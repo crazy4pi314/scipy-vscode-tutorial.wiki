@@ -18,8 +18,8 @@
 
 ## Schedule
 
-- As participants get setup, they should get env setup and anwser poll questions.
-- Announce the optional challenges for folks familiar with content
+- As participants get setup, they should get env setup and anwser [poll questions](https://github.com/crazy4pi314/scipy-vscode-tutorial/discussions/categories/polls).
+- Announce the optional challenges for folks familiar with content, ask folks to share in real time in the [discussions page](https://github.com/crazy4pi314/scipy-vscode-tutorial/discussions/categories/the-tip-line) cool things they found.
 - Helpers who are not presenting can walk around and help folks
 - During breaks, stickers++
 
