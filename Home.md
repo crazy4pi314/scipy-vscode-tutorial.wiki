@@ -1,8 +1,11 @@
-# Presenter infrastructure planning
+# Workshop plan
 
 ## Displays
 
 - The current presenter will be showing their screen in the room, and create a liveshare link with a short alias (via bitly or similar) as needed to ensure its easy to follow along with the presenter.
+  - liveshare: can we auto-accept new participants? Might need to set the [`connectiontype`](https://learn.microsoft.com/en-us/visualstudio/liveshare/reference/connectivity#changing-the-connection-mode) to relay: 
+
+  - Turn on [screencast mode](https://www.youtube.com/watch?v=iHLy8Lstopg) to show keystrokes. This should be all setup in an appropriate profile.
   - Some presentation extensions don't work well with Liveshare yet, so participants may not be able to follow presenter in the slides directly.
 
 ## Setup
